@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    background: #fff;
+}
+
+
+/* =========================
+   PROMO
+========================= */
+
+.promo {
+    height: 62px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 220px;
+
+    text-align: center;
+
+    border-bottom: 1px solid #eee;
+}
+
+.promo div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.promo strong {
+    font-size: 15px;
+}
+
+.promo small {
+    font-size: 12px;
+}
+
+.promo a {
+    background: #050505;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 9px 22px;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 88px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 10%;
+
+    border-bottom: 1px solid #ddd;
+
+    gap: 50px;
+}
+
+.logo {
+    font-size: 34px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    color: #111;
+
+    margin-right: auto;
+}
+
+.navbar nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+
+    color: #333;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+.navbar nav a:hover {
+    color: #ff4b22;
+}
+
+.icons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    white-space: nowrap;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb {
+    max-width: 1280px;
+
+    margin: 25px auto;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    gap: 8px;
+
+    font-size: 12px;
+}
+
+.breadcrumb span {
+    color: #777;
+}
+
+.breadcrumb b {
+    color: #999;
+}
+
+.breadcrumb strong {
+    color: #172033;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    max-width: 950px;
+
+    margin: 95px auto;
+
+    display: grid;
+
+    grid-template-columns: 1.25fr 0.75fr;
+
+    gap: 70px;
+
+    padding: 0 20px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.contact-form h1 {
+    font-size: 30px;
+
+    margin-bottom: 35px;
+}
+
+.contact-form form {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+
+    border: 1px solid #d8d8d8;
+
+    border-radius: 4px;
+
+    padding: 14px;
+
+    margin-bottom: 20px;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #999;
+}
+
+.contact-form textarea {
+    height: 180px;
+
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 160px;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #111;
+
+    color: white;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #333;
+}
+
+
+/* =========================
+   INFO CARDS
+========================= */
+
+.contact-info {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.info-card {
+    background: #fafafa;
+
+    border: 1px solid #e8e8e8;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    min-height: 170px;
+}
+
+.info-card h2 {
+    font-size: 15px;
+
+    margin-bottom: 20px;
+
+    padding-left: 12px;
+
+    border-left: 4px solid #6366f1;
+}
+
+.info-card p {
+    color: #394b62;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+}
+
+.info-card a {
+    color: #5865f2;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #b8b8ff;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: 80px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: #111;
+
+    color: #aaa;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .icons {
+        display: none;
+    }
+
+    .promo {
+        gap: 80px;
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .promo {
+        gap: 30px;
+
+        padding: 0 20px;
+    }
+
+    .promo a {
+        display: none;
+    }
+
+    .navbar {
+        height: 70px;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+
+        margin: 50px auto;
+
+        gap: 40px;
+    }
+
+    .contact-form h1 {
+        font-size: 28px;
+    }
+}
+/* ---------- Header ---------- */
+
+.site-header {
+    height: 78px;
+    padding: 0 7%;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #ff3b30;
+    font-size: 30px;
+    font-weight: 900;
+    text-decoration: none;
+    letter-spacing: -2px;
+}
+
+.site-header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.site-header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.site-header nav a:hover,
+.site-header nav a.active {
+    color: #ff4b2b;
+}
